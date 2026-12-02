@@ -1,0 +1,22 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!--
+        Default (blue) color palette.
+        Keys must be kept in sync with Palette.Dark.xaml: the app loads exactly one of these two dictionaries.
+    -->
+
+    <Color x:Key="Hover">#FF89B2FF</Color>
+    <Color x:Key="ActiveColor">#FFCEE0FF</Color>
+    <Color x:Key="ProgressBarColor">DarkBlue</Color>
+
+    <SolidColorBrush x:Key="WindowBackground" Color="#FF00053C" />
+    <SolidColorBrush x:Key="WindowBorderColor" Color="White" />
+    <SolidColorBrush x:Key="WindowHeaderBackground" Color="#FF183CF3" />
+    <SolidColorBrush x:Key="MainColor" Color="White" />
+    <SolidColorBrush x:Key="HoverColor" Color="{StaticResource Hover}" />
+    <SolidColorBrush x:Key="ActiveColorBrush" Color="{StaticResource ActiveColor}" />
+    <SolidColorBrush x:Key="ProgressBarColorBrush" Color="{StaticResource ProgressBarColor}" />
+    <SolidColorBrush x:Key="ToolBarSubMenuBackground" Color="#FF00053C" />
+</ResourceDictionary>

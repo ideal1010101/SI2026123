@@ -61,6 +61,8 @@
             Margin="0,10" />
         
         <CheckBox IsChecked="{Binding Model.FullScreen}" Content="{x:Static lp:Resources.FullScreen}" />
+        <CheckBox IsChecked="{Binding Model.UseDarkTheme}" Content="{x:Static lp:Resources.DarkTheme}" />
+        <TextBlock Style="{StaticResource CommonText}" Text="{x:Static lp:Resources.RestartRequired}" FontSize="20" Margin="2,2,0,0" />
         <CheckBox IsChecked="{Binding Model.SearchForUpdates}" Content="{x:Static lp:Resources.SeacrhForUpdates}" />
         
         <CheckBox IsChecked="{Binding Model.SendReport}" Content="{x:Static lp:Resources.SendGameReport}">

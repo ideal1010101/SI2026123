@@ -8,6 +8,7 @@
     xmlns:vmm="clr-namespace:SIGame.ViewModel.Models;assembly=SIGame.ViewModel"
     xmlns:localc="clr-namespace:SIGame.Converters"
     xmlns:lb="clr-namespace:SIGame.Behaviors"
+    xmlns:lh="clr-namespace:SIGame.Helpers"
     xmlns:sys="clr-namespace:System;assembly=mscorlib"
     xmlns:uib="clr-namespace:SIUI.Behaviors;assembly=SIUI"
     xmlns:sc="clr-namespace:SICore;assembly=SICore"
@@ -19,6 +20,11 @@
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
+                <!-- The palette must be merged first: the dictionaries below refer to its colors -->
+                <lh:ThemedResourceDictionary
+                    DefaultSource="pack://application:,,,/SIGame;component/Theme/Palette.Default.xaml"
+                    DarkSource="pack://application:,,,/SIGame;component/Theme/Palette.Dark.xaml" />
+
                 <ResourceDictionary Source="/Theme/Controls.xaml" />
                 <ResourceDictionary Source="/Theme/ScrollBar.xaml" />
                 <ResourceDictionary Source="/Theme/Expander.xaml" />
@@ -111,8 +117,6 @@
             <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter1" />
             <localc:BooleanToCollapsedConverter x:Key="BooleanToCollapsedConverter" />
             <localc:PlusOneConverter x:Key="PlusOneConverter" />
-
-            <SolidColorBrush x:Key="WindowBorderColor" Color="White" />
 
             <LinearGradientBrush x:Key="Gradient" StartPoint="0,0" EndPoint="0.5,0" SpreadMethod="Reflect">
                 <GradientStop Offset="0" Color="#00000000" />
@@ -344,7 +348,7 @@
                                             Path=Timers[2].Time,
                                             Converter={StaticResource ReverseTimeConverter}}" />
 
-                                    <Rectangle Grid.Row="1" Grid.ColumnSpan="3" Fill="#FF183CF3" />
+                                    <Rectangle Grid.Row="1" Grid.ColumnSpan="3" Fill="{StaticResource WindowHeaderBackground}" />
 
                                     <TextBlock
                                         Grid.Row="1"

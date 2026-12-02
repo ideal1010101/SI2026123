@@ -105,6 +105,20 @@ public sealed class UserSettings : INotifyPropertyChanged
     }
     
     [DebuggerBrowsable(DebuggerBrowsableState.Never)]
+    private bool _useDarkTheme = false;
+
+    /// <summary>
+    /// Use dark color theme. Applied on the next app start.
+    /// </summary>
+    [XmlAttribute]
+    [DefaultValue(false)]
+    public bool UseDarkTheme
+    {
+        get => _useDarkTheme;
+        set { if (_useDarkTheme != value) { _useDarkTheme = value; OnPropertyChanged(); } }
+    }
+
+    [DebuggerBrowsable(DebuggerBrowsableState.Never)]
     private bool _sendReport = true;
 
     /// <summary>
@@ -284,6 +298,7 @@ public sealed class UserSettings : INotifyPropertyChanged
 
         ConnectionData = settings.ConnectionData;
         FullScreen = settings.FullScreen;
+        UseDarkTheme = settings.UseDarkTheme;
         SearchForUpdates = settings.SearchForUpdates;
         SendReport = settings.SendReport;
         Sound = settings.Sound;

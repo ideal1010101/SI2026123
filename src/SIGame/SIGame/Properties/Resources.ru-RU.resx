@@ -222,6 +222,9 @@
   <data name="CriticalSumPartition" xml:space="preserve">
     <value>% своей суммы от денег лидера для мобилизации</value>
   </data>
+  <data name="DarkTheme" xml:space="preserve">
+    <value>Тёмная тема</value>
+  </data>
   <data name="DefaultSettingsWillBeUsed" xml:space="preserve">
     <value>Будут использованы настройки по умолчанию.</value>
   </data>

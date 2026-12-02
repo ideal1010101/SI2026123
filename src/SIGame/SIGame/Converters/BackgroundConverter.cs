@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SIGame.Helpers;
+using System;
 using System.Globalization;
 using System.Windows;
 using System.Windows.Data;
@@ -24,7 +25,7 @@ public sealed class BackgroundConverter : IValueConverter
             }
             else
             {
-                image.StreamSource = Application.GetResourceStream(new Uri("/SIGame;component/Theme/studia.png", UriKind.Relative)).Stream;
+                image.StreamSource = Application.GetResourceStream(new Uri(ThemeManager.StudiaBackgroundPath, UriKind.Relative)).Stream;
             }
 
             image.EndInit();

@@ -5,16 +5,9 @@
 
     <FontFamily x:Key="Font">pack://application:,,,/SIGame;component/Fonts/#Jost</FontFamily>
     
-    <Color x:Key="Hover">#FF89B2FF</Color>
-    <Color x:Key="ActiveColor">#FFCEE0FF</Color>
-    <Color x:Key="ProgressBarColor">DarkBlue</Color>
+    <!-- Theme-dependent colors (Hover, MainColor, WindowBackground, etc.) are defined in Palette.Default.xaml / Palette.Dark.xaml -->
 
-    <SolidColorBrush x:Key="WindowBackground" Color="#FF00053C" />
     <SolidColorBrush x:Key="TransparentSIButtonBackground" Color="Transparent" />
-    <SolidColorBrush x:Key="MainColor" Color="White" />
-    <SolidColorBrush x:Key="HoverColor" Color="{StaticResource Hover}" />
-    <SolidColorBrush x:Key="ActiveColorBrush" Color="{StaticResource ActiveColor}" />
-    <SolidColorBrush x:Key="ProgressBarColorBrush" Color="{StaticResource ProgressBarColor}" />
 
     <DropShadowEffect x:Key="Effect" ShadowDepth="1" BlurRadius="3" Opacity="1" RenderingBias="Performance" />
 
@@ -139,7 +132,6 @@
 
     <SolidColorBrush x:Key="ToolBarButtonHoverBorder" Color="#80DADADA" />
     <SolidColorBrush x:Key="ToolBarMenuCheckFill" Color="#FF212121" />
-    <SolidColorBrush x:Key="ToolBarSubMenuBackground" Color="#FF00053C" />
     <SolidColorBrush x:Key="ToolBarMenuBorder" Color="#FFB6BDC5" />
     <SolidColorBrush x:Key="ToolBarButtonPressedBorder" Color="#90006CD9" />
     <SolidColorBrush x:Key="ToolBarButtonHover" Color="#210080FF" />

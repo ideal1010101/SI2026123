@@ -62,14 +62,27 @@ public partial class App : Application
     private AppState _appState = new();
 
     /// <summary>
+    /// User settings loaded before the app resources, see the constructor.
+    /// </summary>
+    private readonly UserSettings? _loadedUserSettings;
+
+    /// <summary>
     /// Application name.
     /// </summary>
     public static string ProductName => "SIGame";
 
+    public App()
+    {
+        // Color theme is applied while the resources are loaded in InitializeComponent(),
+        // which happens right after this constructor, so the setting has to be read here.
+        _loadedUserSettings = SettingsManager.LoadUserSettings();
+        ThemeManager.IsDarkTheme = _loadedUserSettings?.UseDarkTheme == true;
+    }
+
     private async void Application_Startup(object sender, StartupEventArgs e)
     {
         _commonSettings = CommonSettings.Default = SettingsManager.LoadCommonSettings();
-        _userSettings = UserSettings.Default = SettingsManager.LoadUserSettings() ?? new UserSettings();
+        _userSettings = UserSettings.Default = _loadedUserSettings ?? new UserSettings();
         _appState = SettingsManager.LoadAppState();
 
         _host = new HostBuilder()

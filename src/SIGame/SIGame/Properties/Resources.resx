@@ -222,6 +222,9 @@
   <data name="CriticalSumPartition" xml:space="preserve">
     <value>Critical score partition for mobilization</value>
   </data>
+  <data name="DarkTheme" xml:space="preserve">
+    <value>Dark theme</value>
+  </data>
   <data name="DefaultSettingsWillBeUsed" xml:space="preserve">
     <value>Default settings will be used</value>
   </data>

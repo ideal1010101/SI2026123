@@ -163,9 +163,11 @@
   <ItemGroup>
     <Resource Include="Resources\game.jpg" />
     <Resource Include="Theme\main_background.png" />
+    <Resource Include="Theme\main_background_dark.png" />
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Theme\studia.png" />
+    <Resource Include="Theme\studia_dark.png" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Sounds\answer_wrong.mp3">
@@ -248,7 +250,9 @@
     <None Remove="Sounds\question_all.mp3" />
     <None Remove="Sounds\question_stake_all.mp3" />
     <None Remove="Theme\main_background.png" />
+    <None Remove="Theme\main_background_dark.png" />
     <None Remove="Theme\studia.png" />
+    <None Remove="Theme\studia_dark.png" />
   </ItemGroup>
   <ItemGroup>
     <Compile Update="Properties\Resources.Designer.cs">

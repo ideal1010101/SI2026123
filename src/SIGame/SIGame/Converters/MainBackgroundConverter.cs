@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SIGame.Helpers;
+using System;
 using System.Globalization;
 using System.Windows;
 using System.Windows.Data;
@@ -26,7 +27,7 @@ public sealed class MainBackgroundConverter : IValueConverter
             }
             else
             {
-                image.StreamSource = Application.GetResourceStream(new Uri("/SIGame;component/Theme/main_background.png", UriKind.Relative)).Stream;
+                image.StreamSource = Application.GetResourceStream(new Uri(ThemeManager.MainBackgroundPath, UriKind.Relative)).Stream;
             }
 
             image.EndInit();
